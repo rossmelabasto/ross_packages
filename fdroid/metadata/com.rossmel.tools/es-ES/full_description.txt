@@ -1,0 +1,7 @@
+Rossmel's Tools es la versión app de tools.rossmel.com: herramientas gratis que corren en tu celular, sin cuenta y sin subir tus archivos.
+
+PDF: unir, dividir, organizar, comprimir, girar, eliminar páginas, numerar, marca de agua, proteger con contraseña (AES-256) y desbloquear. Imágenes: convertir, redimensionar, recortar y PDF a imágenes. Además QR, UUID, contraseñas, JWT, CSV y JSON, hashes, herramientas de texto y Flujos, que encadenan varios pasos y los guardan.
+
+Todo el sitio va dentro de la app, así que funciona sin conexión. Los resultados salen por la hoja «Compartir» de Android.
+
+Word, Excel y PowerPoint a PDF solo está en la web (necesita Chrome).

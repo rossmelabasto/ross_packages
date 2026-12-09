@@ -3,5 +3,6 @@
   {"name": "ross-transcribe", "repo": "rossmelabasto/ross_transcribe", "page": "transcribe"},
   {"name": "ross-record", "repo": "rossmelabasto/ross_record", "page": "record"},
   {"name": "ross-fisheye", "repo": "rossmelabasto/ross_fisheye", "page": "fisheye"},
-  {"name": "ross-tcgp", "repo": "rossmelabasto/ross_tcgp", "page": "tcgp"}
+  {"name": "ross-tcgp", "repo": "rossmelabasto/ross_tcgp", "page": "tcgp"},
+  {"name": "ross-tools", "repo": "rossmelabasto/ross_tools", "page": "tools"}
 ]
