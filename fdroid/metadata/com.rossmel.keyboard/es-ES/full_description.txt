@@ -1,0 +1,7 @@
+Rossmel's Keyboard es mi versión de Re:TUI Keys, el teclado estilo terminal del launcher Re:TUI. No tiene permiso de internet: las palabras, los alias y los ajustes quedan en el celular.
+
+Paquetes de idioma en español, alemán, portugués de Brasil y esperanto (se descargan del release de GitHub), con autocompletado que ignora las tildes y acentos al mantener pulsada cada letra. La tecla de idioma muestra el idioma actual.
+
+Alias de texto: guarda tu correo, nombre o dirección una vez y escribe ;mail para insertarlo. Búsqueda de emojis: escribe :pizza o :risa. Los emojis recientes, los alias y las palabras aprendidas entran en el respaldo del perfil.
+
+Con el launcher Re:TUI toma sus colores, incluidos los temas de día y de noche.

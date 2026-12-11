@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>(function(){var l;try{l=localStorage.getItem('lang')}catch(e){}if(l!=='en'&&l!=='es'){var n=(navigator.languages&&navigator.languages[0])||navigator.language||'en';l=/^es/i.test(n)?'es':'en'}document.documentElement.dataset.lang=l;document.documentElement.lang=l})();</script>
+<title>Rossmel's Keyboard · rOS packages</title>
+<meta name="title-en" content="Rossmel's Keyboard · rOS packages">
+<meta name="title-es" content="Rossmel's Keyboard · paquetes de rOS">
+<meta name="description" content="A terminal-style Android keyboard for the Re:TUI launcher with Spanish, German, Portuguese and Esperanto packs, text aliases and emoji search. Offline, no internet permission.">
+<meta name="theme-color" content="#0b0d0a">
+<link rel="icon" href="../assets/ros-logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../"><img src="../assets/ros-logo-white.svg" alt=""><span>rOS</span><span class="sub">/ packages</span></a>
+    <nav class="nav">
+      <a href="../"><span lang="en">All programs</span><span lang="es">Todos los programas</span></a>
+      <a href="../repository/"><span lang="en">Add the repository</span><span lang="es">Agregar el repositorio</span></a>
+      <a href="https://github.com/rossmelabasto/ross_keyboard"><span lang="en">Source code ↗</span><span lang="es">Código ↗</span></a>
+      <a href="https://ros.rossmel.com">rOS ↗</a>
+    </nav>
+    <button class="lang" type="button">ES</button>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <p class="eyebrow">v@VERSION:ross-keyboard@ · Android · <span lang="en">keyboard</span><span lang="es">teclado</span></p>
+      <h1>Rossmel's Keyboard</h1>
+      <p class="lead" lang="en">My build of Re:TUI Keys, the terminal-style keyboard of the Re:TUI launcher. It adds Spanish, German, Brazilian Portuguese and Esperanto completions that ignore accents, long-press accents, text aliases like <code>;mail</code> and emoji search with <code>:pizza</code>. It works offline: no internet permission.</p>
+      <p class="lead" lang="es">Mi versión de Re:TUI Keys, el teclado estilo terminal del launcher Re:TUI. Suma autocompletado en español, alemán, portugués de Brasil y esperanto que ignora las tildes, acentos al mantener pulsado, alias de texto como <code>;mail</code> y búsqueda de emojis con <code>:pizza</code>. Funciona sin conexión: no pide permiso de internet.</p>
+      <div class="actions">
+        <a class="btn primary" href="#android"><span lang="en">Install</span><span lang="es">Instalar</span></a>
+        <a class="btn" href="https://github.com/rossmelabasto/ross_keyboard"><span lang="en">Source code</span><span lang="es">Código</span></a>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap"><div class="narrow">
+    <section id="android">
+      <h2>Android</h2>
+      <p lang="en">Android 8.0 or newer, 64-bit ARM (almost every phone from the last years). After installing, turn it on in Android's keyboard settings; it follows the colours of the Re:TUI launcher when you use both.</p>
+      <p lang="es">Android 8.0 o más nuevo, ARM de 64 bits (casi todos los celulares de los últimos años). Después de instalarlo, actívalo en los ajustes de teclado de Android; con el launcher Re:TUI toma sus colores.</p>
+<!--fdroid-->
+      <h3 lang="en">With F-Droid (updates on their own)</h3>
+      <h3 lang="es">Con F-Droid (se actualiza solo)</h3>
+      <p lang="en">With <a href="https://f-droid.org">F-Droid</a>, Droid-ify or Neo Store installed, open this on your phone and add the repository:</p>
+      <p lang="es">Con <a href="https://f-droid.org">F-Droid</a>, Droid-ify o Neo Store instalado, abre esto en tu celular y agrega el repositorio:</p>
+      <div class="actions"><a class="btn primary" href="fdroidrepos://repo.rossmel.com/fdroid/repo?fingerprint=@FDROID_FINGERPRINT@"><span lang="en">Add to F-Droid</span><span lang="es">Agregar a F-Droid</span></a></div>
+      <p class="small" lang="en">Or add it by hand, then search for Rossmel's Keyboard:</p>
+      <p class="small" lang="es">O agrégalo a mano y busca Rossmel's Keyboard:</p>
+      <div class="code"><pre><code>https://repo.rossmel.com/fdroid/repo?fingerprint=@FDROID_FINGERPRINT@</code></pre></div>
+<!--/fdroid-->
+      <h3 lang="en">Or download the APK</h3>
+      <h3 lang="es">O descarga el APK</h3>
+      <div class="actions"><a class="btn" href="../download/ross-keyboard.apk"><span lang="en">Download v@VERSION:ross-keyboard@ (APK)</span><span lang="es">Descargar v@VERSION:ross-keyboard@ (APK)</span></a></div>
+      <p class="small" lang="en">Android will ask you to allow installing from your browser.</p>
+      <p class="small" lang="es">Android te pedirá permitir la instalación desde tu navegador.</p>
+    </section>
+
+    <section id="languages">
+      <h2 lang="en">Language packs</h2>
+      <h2 lang="es">Paquetes de idioma</h2>
+      <p lang="en">English is built in. Download the packs you want from the <a href="https://github.com/rossmelabasto/ross_keyboard/releases/latest">latest release</a> and import them in Settings → Language packs; the language key next to Enter switches between them.</p>
+      <p lang="es">El inglés viene incluido. Descarga los paquetes que quieras del <a href="https://github.com/rossmelabasto/ross_keyboard/releases/latest">último release</a> e impórtalos en Ajustes → Language packs; la tecla de idioma junto a Enter cambia entre ellos.</p>
+      <ul>
+        <li lang="en">Spanish, German and Brazilian Portuguese: 120,000 words each. Esperanto: 16,000, with ĉ ĝ ĥ ĵ ŝ ŭ on their own keys.</li>
+        <li lang="es">Español, alemán y portugués de Brasil: 120 000 palabras cada uno. Esperanto: 16 000, con ĉ ĝ ĥ ĵ ŝ ŭ en teclas propias.</li>
+        <li lang="en">Typing without accents still finds the word (<code>cancion</code> → <code>canción</code>), and long-pressing a letter offers its accents.</li>
+        <li lang="es">Escribir sin tildes igual encuentra la palabra (<code>cancion</code> → <code>canción</code>), y mantener pulsada una letra ofrece sus acentos.</li>
+      </ul>
+    </section>
+
+    <section id="aliases">
+      <h2 lang="en">Text aliases</h2>
+      <h2 lang="es">Alias de texto</h2>
+      <p lang="en">Save the text you type over and over (e-mail, name, phone, address) in Settings → Aliases, one per line: <code>mail = you@example.com</code>. Then type <code>;mail</code>: the suggestion strip offers the text, and SPACE after the full alias expands it. Aliases stay on the phone, never show in password fields and are part of the profile backup.</p>
+      <p lang="es">Guarda lo que escribes una y otra vez (correo, nombre, teléfono, dirección) en Ajustes → Aliases, uno por línea: <code>mail = tu@correo.com</code>. Luego escribe <code>;mail</code>: la barra de sugerencias ofrece el texto, y ESPACIO después del alias completo lo expande. Los alias quedan en el celular, nunca aparecen en campos de contraseña y entran en el respaldo del perfil.</p>
+      <p class="small" lang="en">From the Re:TUI launcher, an alias can open that section: <code>intent -activity -n com.rossmel.keyboard/com.dvil.retui.keyboard.KeyboardSettingsActivity --es section aliases</code></p>
+      <p class="small" lang="es">Desde el launcher Re:TUI, un alias puede abrir esa sección: <code>intent -activity -n com.rossmel.keyboard/com.dvil.retui.keyboard.KeyboardSettingsActivity --es section aliases</code></p>
+    </section>
+
+    <section id="emoji">
+      <h2>Emoji</h2>
+      <p lang="en">Type <code>:</code> and a name to search emoji (<code>:pizza</code>, <code>:laugh</code>, <code>:risa</code>), in the active language and English. Words that clearly name an emoji (pizza) can offer it after the word, and recent emoji come first and survive a profile restore.</p>
+      <p lang="es">Escribe <code>:</code> y un nombre para buscar emojis (<code>:pizza</code>, <code>:laugh</code>, <code>:risa</code>), en el idioma activo y en inglés. Las palabras que nombran un emoji (pizza) pueden ofrecerlo después de la palabra, y los emojis recientes salen primero y sobreviven a la restauración del perfil.</p>
+    </section>
+
+    <section id="credits">
+      <h2 lang="en">Credits</h2>
+      <h2 lang="es">Créditos</h2>
+      <p lang="en">Based on <a href="https://github.com/DvilSpawn/Re-TUI-Keys">Re:TUI Keys</a> by DvilSpawn (MIT); each change is on its own branch to offer it back. Emoji names from Unicode CLDR (Unicode License v3). Word lists from <a href="https://github.com/hermitdave/FrequencyWords">FrequencyWords</a> (CC BY-SA 4.0).</p>
+      <p lang="es">Basado en <a href="https://github.com/DvilSpawn/Re-TUI-Keys">Re:TUI Keys</a> de DvilSpawn (MIT); cada cambio está en su propia rama para ofrecérselo al proyecto original. Nombres de emojis de Unicode CLDR (Unicode License v3). Listas de palabras de <a href="https://github.com/hermitdave/FrequencyWords">FrequencyWords</a> (CC BY-SA 4.0).</p>
+    </section>
+
+    <section id="changes">
+      <h2 lang="en">Changes</h2>
+      <h2 lang="es">Cambios</h2>
+      <div class="changelog" lang="en">
+@CHANGELOG_EN:ross-keyboard@
+      </div>
+      <div class="changelog" lang="es">
+@CHANGELOG_ES:ross-keyboard@
+      </div>
+    </section>
+  </div></div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span lang="en">Made by <a href="https://portfolio.rossmel.com">Rossmel Abasto</a></span>
+    <span lang="es">Hecho por <a href="https://portfolio.rossmel.com">Rossmel Abasto</a></span>
+    <nav>
+      <a href="https://github.com/rossmelabasto/ross_keyboard"><span lang="en">Source code</span><span lang="es">Código</span></a>
+      <a href="https://github.com/rossmelabasto/ross_keyboard/issues"><span lang="en">Report a problem</span><span lang="es">Reportar un problema</span></a>
+      <a href="../"><span lang="en">All packages</span><span lang="es">Todos los paquetes</span></a>
+    </nav>
+  </div>
+</footer>
+<script src="../assets/site.js"></script>
+</body>
+</html>

@@ -1,0 +1,7 @@
+Rossmel's Keyboard is my build of Re:TUI Keys, the terminal-style keyboard of the Re:TUI launcher. It has no internet permission: words, aliases and settings stay on the phone.
+
+Language packs for Spanish, German, Brazilian Portuguese and Esperanto (download them from the GitHub release) with completions that ignore accents and long-press accents on every letter. The language key shows the current language.
+
+Text aliases: save your e-mail, name or address once and type ;mail to insert it. Emoji search: type :pizza or :laugh. Recent emoji, aliases and learned words are part of the profile backup.
+
+With the Re:TUI launcher it takes the launcher's colours, including the day and night presets.

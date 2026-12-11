@@ -1,0 +1,1 @@
+Teclado estilo terminal: paquetes de idioma, alias de texto y búsqueda de emojis
