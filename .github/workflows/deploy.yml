@@ -119,7 +119,8 @@ jobs:
           work=$RUNNER_TEMP/fdroid
           mkdir -p "$work/repo/icons"
           cp -r fdroid/config.yml fdroid/metadata "$work/"
-          cp fdroid/icon.png "$work/repo/icons/icon.png"
+          # repo_icon is read from the config folder; without it, fdroid draws a QR code instead.
+          cp fdroid/icon.png "$work/icon.png"
           cp "${apks[@]}" "$work/repo/"
           printf '%s' "$FDROID_KEYSTORE" | base64 -d > "$work/keystore.p12"
           chmod 600 "$work/config.yml" "$work/keystore.p12"
