@@ -158,3 +158,11 @@ jobs:
           path: _site
       - id: deployment
         uses: actions/deploy-pages@v5
+
+      # Only the failure reaches Telegram; see github.com/rossmelabasto/ross_hooks.
+      - if: always()
+        uses: rossmelabasto/ross_hooks/actions/publish@425df7362f2667c6850f815722d16322b4bf72cf
+        with:
+          api-url: ${{ vars.ROSS_HOOKS_URL }}
+          api-key: ${{ secrets.ROSS_HOOKS_KEY }}
+          type: ${{ job.status == 'success' && 'deploy.succeeded' || 'deploy.failed' }}
